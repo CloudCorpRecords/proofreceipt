@@ -1,6 +1,6 @@
 {
   "bin": {
-    "cleanread": "dist/cli.js"
+    "proofreceipt": "dist/cli.js"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1",
@@ -19,9 +19,9 @@
     "dist",
     "server.json"
   ],
-  "homepage": "https://github.com/CloudCorpRecords/cleanread#readme",
+  "homepage": "https://github.com/CloudCorpRecords/proofreceipt#readme",
   "license": "MIT",
-  "mcpName": "io.github.CloudCorpRecords/cleanread",
+  "mcpName": "io.github.CloudCorpRecords/proofreceipt",
   "name": "@reneturcios/proofreceipt",
   "private": false,
   "publishConfig": {
@@ -29,7 +29,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/CloudCorpRecords/cleanread.git"
+    "url": "git+https://github.com/CloudCorpRecords/proofreceipt.git"
   },
   "scripts": {
     "build": "tsc",
